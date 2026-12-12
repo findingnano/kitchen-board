@@ -1,22 +1,22 @@
 {
-  "week_of": "2026-12-07",
-  "through": "2026-12-13",
+  "week_of": "2026-12-14",
+  "through": "2026-12-20",
   "source": "Health Bot",
   "days": [
     {
-      "date": "2026-12-07",
+      "date": "2026-12-14",
       "weekday": "Monday",
       "breakfast": {
-        "name": "Sausage + pepper egg bites",
+        "name": "Turkey bacon + Swiss egg bites",
         "minutes": 35,
         "serves": 2,
         "ingredients": [
           "10 large eggs",
-          "8 oz turkey breakfast sausage (half a 1 lb package)",
-          "1 red bell pepper, finely diced",
+          "6 slices turkey bacon",
           "1 cup baby spinach, chopped",
+          "1/2 red bell pepper, finely diced",
           "1/2 cup low-fat cottage cheese",
-          "1/2 cup shredded part-skim mozzarella",
+          "1/2 cup shredded Swiss cheese",
           "1/4 tsp garlic powder",
           "Salt and pepper",
           "Cooking spray",
@@ -24,67 +24,66 @@
         ],
         "steps": [
           "On Sunday, heat the oven to 350 F and spray a 12-cup muffin tin well.",
-          "Brown the sausage in a skillet over medium heat, breaking it up, 5 to 6 minutes. Let it cool a few minutes.",
-          "Divide the sausage, bell pepper, and spinach among the cups.",
+          "Cook the turkey bacon in a skillet over medium heat until crisp, 6 to 8 minutes, then chop it.",
+          "Divide the bacon, spinach, and bell pepper among the cups.",
           "Whisk the eggs, cottage cheese, garlic powder, a pinch of salt, and pepper, then pour into the cups about three-quarters full.",
-          "Top with the mozzarella and bake 20 to 22 minutes until set in the center.",
+          "Top with the Swiss and bake 20 to 22 minutes until set in the center.",
           "Cool, then refrigerate in a sealed container.",
           "To serve, microwave 2 egg bites per person for 45 to 60 seconds and eat with a clementine or two."
         ]
       },
       "lunch": {
-        "name": "Mango-pineapple smoothie",
+        "name": "Blueberry-cherry smoothie",
         "minutes": 5,
         "serves": 2,
         "ingredients": [
           "2 scoops vanilla protein powder",
-          "1 cup frozen mango",
-          "1 cup frozen pineapple",
+          "1 cup frozen wild blueberries",
+          "1 cup frozen dark sweet cherries",
           "2 handfuls baby spinach",
           "1 1/2 cups unsweetened almond milk",
           "1/2 cup plain Greek yogurt (2%)",
           "2 tbsp almond butter",
-          "1 tbsp chia seeds",
-          "Optional: 1/2 tsp grated fresh ginger, a squeeze of lime, or 1/4 tsp turmeric"
+          "1 tbsp ground flaxseed",
+          "Optional: 1/2 tsp cinnamon, 1 tbsp cocoa powder, or a squeeze of lemon"
         ],
         "steps": [
           "Add almond milk and yogurt to the blender first.",
-          "Add protein powder, spinach, mango, pineapple, almond butter, and chia seeds.",
+          "Add protein powder, spinach, blueberries, cherries, almond butter, and flaxseed.",
           "Blend on high 45 to 60 seconds until smooth, adding a splash of water if too thick.",
           "Pour into two glasses and drink right away."
         ]
       },
       "dinner": {
-        "name": "Italian chicken sheet pan",
-        "minutes": 30,
+        "name": "Rosemary chicken sheet pan",
+        "minutes": 35,
         "serves": 2,
         "ingredients": [
-          "1 1/4 lb boneless skinless chicken breasts, cut in 1 1/2-inch pieces",
-          "1 large broccoli crown, cut in florets (about 4 cups)",
-          "1 red bell pepper, sliced",
+          "1 1/4 lb boneless skinless chicken thighs",
+          "1 package (about 20 oz) pre-cut butternut squash cubes",
+          "10 oz Brussels sprouts, halved",
           "1/2 red onion, cut in wedges",
           "2 tbsp olive oil, divided",
-          "1 1/2 tsp Italian seasoning, divided",
-          "1/2 tsp garlic powder",
-          "1/4 tsp red pepper flakes",
-          "1/4 cup grated Parmesan",
-          "1 lemon",
+          "3 garlic cloves, minced",
+          "1 tsp dried rosemary, crushed",
+          "1/2 tsp smoked paprika",
+          "1 tbsp balsamic vinegar",
           "Salt and pepper"
         ],
         "steps": [
           "Heat the oven to 425 F and line a large sheet pan.",
-          "Toss the chicken with 1 tbsp oil, half the Italian seasoning, the garlic powder, 1/2 tsp salt, and pepper.",
-          "Toss the broccoli, bell pepper, and onion with the remaining oil, Italian seasoning, pepper flakes, and a pinch of salt.",
-          "Spread everything in a single layer (use two pans if crowded) and roast 18 to 20 minutes until the chicken reaches 165 F.",
-          "Sprinkle with the Parmesan, roast 2 minutes more, and finish with a squeeze of lemon."
+          "Toss the squash, Brussels sprouts, and onion with 1 tbsp oil, 1/2 tsp salt, and pepper and roast 10 minutes.",
+          "Meanwhile, toss the chicken with the remaining oil, the garlic, rosemary, paprika, 1/2 tsp salt, and pepper.",
+          "Add the chicken to the pan (use two pans if crowded) and roast 18 to 20 minutes more until the chicken reaches 175 F and the vegetables are browned.",
+          "Drizzle the balsamic over everything and serve."
         ]
       }
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-15",
       "weekday": "Tuesday",
       "breakfast": {
-        "name": "Raspberry-almond oats",
+        "name": "Gingerbread pear oats",
         "minutes": 5,
         "serves": 2,
         "ingredients": [
@@ -93,439 +92,450 @@
           "1/2 cup plain Greek yogurt (2%)",
           "1 scoop vanilla protein powder",
           "1 tbsp chia seeds",
-          "1 cup frozen raspberries",
-          "1 tbsp almond butter",
-          "2 tbsp sliced almonds"
+          "1 tsp cinnamon",
+          "1/2 tsp ground ginger",
+          "Pinch of nutmeg",
+          "2 tsp maple syrup",
+          "1 ripe pear, diced",
+          "2 tbsp chopped pecans"
         ],
         "steps": [
-          "The night before, whisk the almond milk, Greek yogurt, and protein powder until smooth.",
-          "Stir in the oats and chia seeds. Spoon half the raspberries into two jars, add the oats, and top with the rest of the raspberries.",
-          "Cover and refrigerate overnight (the frozen berries thaw into a quick jam).",
-          "In the morning, stir, add a splash of milk if thick, and top with the almond butter and sliced almonds."
+          "The night before, whisk the almond milk, Greek yogurt, protein powder, cinnamon, ginger, nutmeg, and maple syrup until smooth.",
+          "Stir in the oats, chia seeds, and half the diced pear, then divide between two jars.",
+          "Cover and refrigerate overnight. Keep the rest of the pear covered in the fridge.",
+          "In the morning, stir, add a splash of milk if thick, and top with the rest of the pear and the pecans."
         ]
       },
       "lunch": {
-        "name": "Mango-pineapple smoothie",
+        "name": "Blueberry-cherry smoothie",
         "minutes": 5,
         "serves": 2,
         "ingredients": [
           "2 scoops vanilla protein powder",
-          "1 cup frozen mango",
-          "1 cup frozen pineapple",
+          "1 cup frozen wild blueberries",
+          "1 cup frozen dark sweet cherries",
           "2 handfuls baby spinach",
           "1 1/2 cups unsweetened almond milk",
           "1/2 cup plain Greek yogurt (2%)",
           "2 tbsp almond butter",
-          "1 tbsp chia seeds",
-          "Optional: 1/2 tsp grated fresh ginger, a squeeze of lime, or 1/4 tsp turmeric"
+          "1 tbsp ground flaxseed",
+          "Optional: 1/2 tsp cinnamon, 1 tbsp cocoa powder, or a squeeze of lemon"
         ],
         "steps": [
           "Add almond milk and yogurt to the blender first.",
-          "Add protein powder, spinach, mango, pineapple, almond butter, and chia seeds.",
+          "Add protein powder, spinach, blueberries, cherries, almond butter, and flaxseed.",
           "Blend on high 45 to 60 seconds until smooth, adding a splash of water if too thick.",
           "Pour into two glasses and drink right away."
         ]
       },
       "dinner": {
-        "name": "Sesame turkey rice bowls",
+        "name": "Shrimp fried cauli rice",
         "minutes": 20,
         "serves": 2,
         "ingredients": [
-          "1 lb lean ground turkey (93%)",
+          "1 lb large shrimp, peeled and deveined (thawed if frozen)",
+          "1 bag (10 to 12 oz) frozen riced cauliflower",
+          "1 cup frozen peas and carrots",
+          "2 large eggs, beaten",
+          "1 tbsp olive oil",
           "1 tsp toasted sesame oil",
-          "1 tsp olive oil",
           "3 garlic cloves, minced",
           "1 tbsp grated fresh ginger",
+          "4 green onions, sliced",
           "3 tbsp low-sodium soy sauce",
+          "1 tsp rice vinegar",
+          "Sriracha (optional)"
+        ],
+        "steps": [
+          "Pat the shrimp dry. Heat the olive oil in a large skillet over medium-high heat and cook the shrimp 1 to 2 minutes per side until pink. Move to a plate.",
+          "Add the cauliflower rice and peas and carrots straight from frozen and cook 5 to 6 minutes, stirring, until hot and any water cooks off.",
+          "Push everything to one side, add the eggs, and scramble until just set, about 1 minute, then stir them in.",
+          "Add the garlic, ginger, and most of the green onions and cook 30 seconds.",
+          "Return the shrimp, add the soy sauce, rice vinegar, and sesame oil, and toss 1 minute. Top with the rest of the green onions and sriracha."
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": "Wednesday",
+      "breakfast": {
+        "name": "Turkey bacon + Swiss egg bites",
+        "minutes": 35,
+        "serves": 2,
+        "ingredients": [
+          "10 large eggs",
+          "6 slices turkey bacon",
+          "1 cup baby spinach, chopped",
+          "1/2 red bell pepper, finely diced",
+          "1/2 cup low-fat cottage cheese",
+          "1/2 cup shredded Swiss cheese",
+          "1/4 tsp garlic powder",
+          "Salt and pepper",
+          "Cooking spray",
+          "Clementines (on the side)"
+        ],
+        "steps": [
+          "On Sunday, heat the oven to 350 F and spray a 12-cup muffin tin well.",
+          "Cook the turkey bacon in a skillet over medium heat until crisp, 6 to 8 minutes, then chop it.",
+          "Divide the bacon, spinach, and bell pepper among the cups.",
+          "Whisk the eggs, cottage cheese, garlic powder, a pinch of salt, and pepper, then pour into the cups about three-quarters full.",
+          "Top with the Swiss and bake 20 to 22 minutes until set in the center.",
+          "Cool, then refrigerate in a sealed container.",
+          "To serve, microwave 2 egg bites per person for 45 to 60 seconds and eat with a clementine or two."
+        ]
+      },
+      "lunch": {
+        "name": "Blueberry-cherry smoothie",
+        "minutes": 5,
+        "serves": 2,
+        "ingredients": [
+          "2 scoops vanilla protein powder",
+          "1 cup frozen wild blueberries",
+          "1 cup frozen dark sweet cherries",
+          "2 handfuls baby spinach",
+          "1 1/2 cups unsweetened almond milk",
+          "1/2 cup plain Greek yogurt (2%)",
+          "2 tbsp almond butter",
+          "1 tbsp ground flaxseed",
+          "Optional: 1/2 tsp cinnamon, 1 tbsp cocoa powder, or a squeeze of lemon"
+        ],
+        "steps": [
+          "Add almond milk and yogurt to the blender first.",
+          "Add protein powder, spinach, blueberries, cherries, almond butter, and flaxseed.",
+          "Blend on high 45 to 60 seconds until smooth, adding a splash of water if too thick.",
+          "Pour into two glasses and drink right away."
+        ]
+      },
+      "dinner": {
+        "name": "Turkey meatball wedding soup",
+        "minutes": 35,
+        "serves": 2,
+        "ingredients": [
+          "1 lb lean ground turkey (93%)",
+          "1 large egg",
+          "1/4 cup Italian breadcrumbs",
+          "1/4 cup grated Parmesan, plus more to serve",
+          "1 tsp Italian seasoning",
+          "4 garlic cloves, minced, divided",
+          "1 tbsp olive oil",
+          "1 yellow onion, diced",
+          "2 carrots, diced",
+          "2 celery ribs, diced",
+          "8 cups low-sodium chicken broth",
+          "1 can (15 oz) cannellini beans, rinsed",
+          "5 oz baby spinach",
+          "1 lemon",
+          "Salt and pepper"
+        ],
+        "steps": [
+          "Mix the turkey, egg, breadcrumbs, Parmesan, Italian seasoning, 2 cloves of the garlic, 1/2 tsp salt, and pepper. Roll into 3/4-inch meatballs (about 30).",
+          "Heat the oil in a large pot over medium heat and cook the onion, carrots, and celery 5 minutes. Add the rest of the garlic for 30 seconds.",
+          "Add the broth and bring to a boil, then lower to a simmer and gently drop in the meatballs.",
+          "Simmer 10 to 12 minutes until the meatballs reach 165 F, adding the beans for the last 3 minutes.",
+          "Stir in the spinach until wilted, add the juice of the lemon, and season to taste. Serve with extra Parmesan."
+        ]
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "breakfast": {
+        "name": "Gingerbread pear oats",
+        "minutes": 5,
+        "serves": 2,
+        "ingredients": [
+          "1 cup old-fashioned rolled oats",
+          "1 1/4 cups unsweetened almond milk",
+          "1/2 cup plain Greek yogurt (2%)",
+          "1 scoop vanilla protein powder",
+          "1 tbsp chia seeds",
+          "1 tsp cinnamon",
+          "1/2 tsp ground ginger",
+          "Pinch of nutmeg",
+          "2 tsp maple syrup",
+          "1 ripe pear, diced",
+          "2 tbsp chopped pecans"
+        ],
+        "steps": [
+          "The night before, whisk the almond milk, Greek yogurt, protein powder, cinnamon, ginger, nutmeg, and maple syrup until smooth.",
+          "Stir in the oats, chia seeds, and half the diced pear, then divide between two jars.",
+          "Cover and refrigerate overnight. Keep the rest of the pear covered in the fridge.",
+          "In the morning, stir, add a splash of milk if thick, and top with the rest of the pear and the pecans."
+        ]
+      },
+      "lunch": {
+        "name": "Blueberry-cherry smoothie",
+        "minutes": 5,
+        "serves": 2,
+        "ingredients": [
+          "2 scoops vanilla protein powder",
+          "1 cup frozen wild blueberries",
+          "1 cup frozen dark sweet cherries",
+          "2 handfuls baby spinach",
+          "1 1/2 cups unsweetened almond milk",
+          "1/2 cup plain Greek yogurt (2%)",
+          "2 tbsp almond butter",
+          "1 tbsp ground flaxseed",
+          "Optional: 1/2 tsp cinnamon, 1 tbsp cocoa powder, or a squeeze of lemon"
+        ],
+        "steps": [
+          "Add almond milk and yogurt to the blender first.",
+          "Add protein powder, spinach, blueberries, cherries, almond butter, and flaxseed.",
+          "Blend on high 45 to 60 seconds until smooth, adding a splash of water if too thick.",
+          "Pour into two glasses and drink right away."
+        ]
+      },
+      "dinner": {
+        "name": "Chicken piccata",
+        "minutes": 25,
+        "serves": 2,
+        "ingredients": [
+          "2 boneless skinless chicken breasts (about 1 1/4 lb), sliced in half horizontally",
+          "3 tbsp all-purpose flour",
+          "2 tbsp olive oil, divided",
+          "12 oz green beans, trimmed",
+          "3 garlic cloves, minced",
+          "1/2 cup low-sodium chicken broth",
+          "1 lemon",
+          "2 tbsp capers, drained",
+          "1 tbsp butter",
+          "2 tbsp chopped parsley",
+          "Salt and pepper"
+        ],
+        "steps": [
+          "Season the cutlets with salt and pepper and dust lightly with the flour.",
+          "Heat 1 tbsp oil in a large skillet over medium-high heat and cook the chicken 3 to 4 minutes per side until 165 F. Move to a plate.",
+          "Meanwhile, microwave the green beans in a covered bowl with 2 tbsp water for 4 minutes, then toss with the remaining oil and a pinch of salt.",
+          "Lower the heat to medium, add the garlic to the skillet for 30 seconds, then add the broth, the juice of the lemon, and the capers, scraping up the browned bits. Simmer 2 to 3 minutes.",
+          "Stir in the butter, return the chicken for 1 minute, sprinkle with parsley, and serve with the green beans."
+        ]
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "weekday": "Friday",
+      "breakfast": {
+        "name": "Turkey bacon + Swiss egg bites",
+        "minutes": 35,
+        "serves": 2,
+        "ingredients": [
+          "10 large eggs",
+          "6 slices turkey bacon",
+          "1 cup baby spinach, chopped",
+          "1/2 red bell pepper, finely diced",
+          "1/2 cup low-fat cottage cheese",
+          "1/2 cup shredded Swiss cheese",
+          "1/4 tsp garlic powder",
+          "Salt and pepper",
+          "Cooking spray",
+          "Clementines (on the side)"
+        ],
+        "steps": [
+          "On Sunday, heat the oven to 350 F and spray a 12-cup muffin tin well.",
+          "Cook the turkey bacon in a skillet over medium heat until crisp, 6 to 8 minutes, then chop it.",
+          "Divide the bacon, spinach, and bell pepper among the cups.",
+          "Whisk the eggs, cottage cheese, garlic powder, a pinch of salt, and pepper, then pour into the cups about three-quarters full.",
+          "Top with the Swiss and bake 20 to 22 minutes until set in the center.",
+          "Cool, then refrigerate in a sealed container.",
+          "To serve, microwave 2 egg bites per person for 45 to 60 seconds and eat with a clementine or two."
+        ]
+      },
+      "lunch": {
+        "name": "Blueberry-cherry smoothie",
+        "minutes": 5,
+        "serves": 2,
+        "ingredients": [
+          "2 scoops vanilla protein powder",
+          "1 cup frozen wild blueberries",
+          "1 cup frozen dark sweet cherries",
+          "2 handfuls baby spinach",
+          "1 1/2 cups unsweetened almond milk",
+          "1/2 cup plain Greek yogurt (2%)",
+          "2 tbsp almond butter",
+          "1 tbsp ground flaxseed",
+          "Optional: 1/2 tsp cinnamon, 1 tbsp cocoa powder, or a squeeze of lemon"
+        ],
+        "steps": [
+          "Add almond milk and yogurt to the blender first.",
+          "Add protein powder, spinach, blueberries, cherries, almond butter, and flaxseed.",
+          "Blend on high 45 to 60 seconds until smooth, adding a splash of water if too thick.",
+          "Pour into two glasses and drink right away."
+        ]
+      },
+      "dinner": {
+        "name": "Flank steak stir-fry",
+        "minutes": 25,
+        "serves": 2,
+        "ingredients": [
+          "1 lb flank steak, sliced thin against the grain",
+          "1 tbsp cornstarch",
+          "3 tbsp low-sodium soy sauce, divided",
+          "1 red bell pepper, sliced",
+          "1 yellow bell pepper, sliced",
+          "8 oz snap peas",
+          "1 tbsp olive oil",
+          "1 tsp toasted sesame oil",
+          "3 garlic cloves, minced",
+          "1 tbsp grated fresh ginger",
           "1 tbsp rice vinegar",
           "1 tsp honey",
-          "1 tsp sriracha (optional)",
+          "Pinch of red pepper flakes",
           "1 pouch (8.8 oz) microwavable brown rice",
-          "1 cucumber, sliced",
-          "1 cup shredded carrots",
           "2 green onions, sliced",
           "1 tsp sesame seeds"
         ],
         "steps": [
+          "Toss the steak with the cornstarch and 1 tbsp soy sauce. Stir the remaining soy sauce, rice vinegar, honey, and pepper flakes in a small bowl.",
           "Microwave the rice according to the package.",
-          "Heat both oils in a large skillet over medium-high heat and cook the turkey, breaking it up, until no longer pink, 5 to 6 minutes.",
-          "Add the garlic and ginger and cook 30 seconds.",
-          "Stir in the soy sauce, rice vinegar, honey, and sriracha and simmer 1 to 2 minutes until glossy.",
-          "Divide the rice between two bowls and top with the turkey, cucumber, carrots, green onions, and sesame seeds."
+          "Heat the olive oil in a large skillet over high heat and sear the steak in a single layer, 1 to 2 minutes per side. Move to a plate.",
+          "Add the peppers and snap peas and stir-fry 3 to 4 minutes until crisp-tender. Add the garlic and ginger for 30 seconds.",
+          "Return the steak with the sauce and sesame oil and toss 1 minute until glossy. Serve over the rice with green onions and sesame seeds."
         ]
       }
     },
     {
-      "date": "2026-12-09",
-      "weekday": "Wednesday",
+      "date": "2026-12-19",
+      "weekday": "Saturday",
       "breakfast": {
-        "name": "Sausage + pepper egg bites",
-        "minutes": 35,
-        "serves": 2,
-        "ingredients": [
-          "10 large eggs",
-          "8 oz turkey breakfast sausage (half a 1 lb package)",
-          "1 red bell pepper, finely diced",
-          "1 cup baby spinach, chopped",
-          "1/2 cup low-fat cottage cheese",
-          "1/2 cup shredded part-skim mozzarella",
-          "1/4 tsp garlic powder",
-          "Salt and pepper",
-          "Cooking spray",
-          "Clementines (on the side)"
-        ],
-        "steps": [
-          "On Sunday, heat the oven to 350 F and spray a 12-cup muffin tin well.",
-          "Brown the sausage in a skillet over medium heat, breaking it up, 5 to 6 minutes. Let it cool a few minutes.",
-          "Divide the sausage, bell pepper, and spinach among the cups.",
-          "Whisk the eggs, cottage cheese, garlic powder, a pinch of salt, and pepper, then pour into the cups about three-quarters full.",
-          "Top with the mozzarella and bake 20 to 22 minutes until set in the center.",
-          "Cool, then refrigerate in a sealed container.",
-          "To serve, microwave 2 egg bites per person for 45 to 60 seconds and eat with a clementine or two."
-        ]
-      },
-      "lunch": {
-        "name": "Mango-pineapple smoothie",
-        "minutes": 5,
-        "serves": 2,
-        "ingredients": [
-          "2 scoops vanilla protein powder",
-          "1 cup frozen mango",
-          "1 cup frozen pineapple",
-          "2 handfuls baby spinach",
-          "1 1/2 cups unsweetened almond milk",
-          "1/2 cup plain Greek yogurt (2%)",
-          "2 tbsp almond butter",
-          "1 tbsp chia seeds",
-          "Optional: 1/2 tsp grated fresh ginger, a squeeze of lime, or 1/4 tsp turmeric"
-        ],
-        "steps": [
-          "Add almond milk and yogurt to the blender first.",
-          "Add protein powder, spinach, mango, pineapple, almond butter, and chia seeds.",
-          "Blend on high 45 to 60 seconds until smooth, adding a splash of water if too thick.",
-          "Pour into two glasses and drink right away."
-        ]
-      },
-      "dinner": {
-        "name": "Coconut chicken curry",
-        "minutes": 30,
-        "serves": 2,
-        "ingredients": [
-          "1 1/2 lb boneless skinless chicken thighs, cut in 1-inch pieces",
-          "1 tbsp olive oil",
-          "1 yellow onion, diced",
-          "3 garlic cloves, minced",
-          "1 tbsp grated fresh ginger",
-          "2 tbsp mild curry powder",
-          "1 tsp ground turmeric",
-          "1 can (13.5 oz) light coconut milk",
-          "1 can (14.5 oz) diced tomatoes",
-          "1 can (15 oz) chickpeas, rinsed",
-          "5 oz baby spinach",
-          "1 lime",
-          "1 bag (10 to 12 oz) frozen riced cauliflower",
-          "2 tbsp chopped cilantro",
-          "Salt"
-        ],
-        "steps": [
-          "Heat the oil in a large deep skillet or pot over medium-high heat and cook the onion 4 minutes.",
-          "Add the chicken and 3/4 tsp salt and cook 5 minutes until no longer pink on the outside.",
-          "Stir in the garlic, ginger, curry powder, and turmeric for 1 minute.",
-          "Add the coconut milk, tomatoes, and chickpeas and simmer 10 to 12 minutes until the chicken reaches 165 F and the sauce thickens. Meanwhile, microwave the cauliflower rice.",
-          "Stir in the spinach until wilted, then the juice of the lime. Serve half over the cauliflower rice with cilantro."
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "weekday": "Thursday",
-      "breakfast": {
-        "name": "Raspberry-almond oats",
-        "minutes": 5,
-        "serves": 2,
-        "ingredients": [
-          "1 cup old-fashioned rolled oats",
-          "1 1/4 cups unsweetened almond milk",
-          "1/2 cup plain Greek yogurt (2%)",
-          "1 scoop vanilla protein powder",
-          "1 tbsp chia seeds",
-          "1 cup frozen raspberries",
-          "1 tbsp almond butter",
-          "2 tbsp sliced almonds"
-        ],
-        "steps": [
-          "The night before, whisk the almond milk, Greek yogurt, and protein powder until smooth.",
-          "Stir in the oats and chia seeds. Spoon half the raspberries into two jars, add the oats, and top with the rest of the raspberries.",
-          "Cover and refrigerate overnight (the frozen berries thaw into a quick jam).",
-          "In the morning, stir, add a splash of milk if thick, and top with the almond butter and sliced almonds."
-        ]
-      },
-      "lunch": {
-        "name": "Mango-pineapple smoothie",
-        "minutes": 5,
-        "serves": 2,
-        "ingredients": [
-          "2 scoops vanilla protein powder",
-          "1 cup frozen mango",
-          "1 cup frozen pineapple",
-          "2 handfuls baby spinach",
-          "1 1/2 cups unsweetened almond milk",
-          "1/2 cup plain Greek yogurt (2%)",
-          "2 tbsp almond butter",
-          "1 tbsp chia seeds",
-          "Optional: 1/2 tsp grated fresh ginger, a squeeze of lime, or 1/4 tsp turmeric"
-        ],
-        "steps": [
-          "Add almond milk and yogurt to the blender first.",
-          "Add protein powder, spinach, mango, pineapple, almond butter, and chia seeds.",
-          "Blend on high 45 to 60 seconds until smooth, adding a splash of water if too thick.",
-          "Pour into two glasses and drink right away."
-        ]
-      },
-      "dinner": {
-        "name": "Blackened cod tacos",
+        "name": "Cranberry-orange pancakes",
         "minutes": 20,
         "serves": 2,
         "ingredients": [
-          "1 lb cod fillets",
-          "1 tsp chili powder",
-          "1 tsp smoked paprika",
-          "1/2 tsp ground cumin",
-          "1/2 tsp garlic powder",
-          "1/2 tsp salt",
-          "1 tbsp olive oil",
-          "3 cups coleslaw mix (about half a 14 oz bag)",
-          "1/3 cup plain Greek yogurt (2%)",
-          "2 limes",
-          "2 tbsp chopped cilantro",
-          "1 avocado, sliced",
-          "6 small corn tortillas (or romaine leaves)",
-          "Salsa (optional)"
-        ],
-        "steps": [
-          "Mix the chili powder, paprika, cumin, garlic powder, and salt. Pat the cod dry and rub the spices all over.",
-          "For the slaw, whisk the yogurt with the juice of 1 lime and a pinch of salt, then toss with the coleslaw mix and cilantro.",
-          "Heat the oil in a large nonstick skillet over medium-high heat and cook the cod 3 to 4 minutes per side until it flakes easily (145 F).",
-          "Warm the tortillas in a dry skillet, or wrap them in a damp paper towel and microwave 30 seconds.",
-          "Flake the cod into the tortillas and top with slaw, avocado, salsa, and lime wedges."
-        ]
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "weekday": "Friday",
-      "breakfast": {
-        "name": "Sausage + pepper egg bites",
-        "minutes": 35,
-        "serves": 2,
-        "ingredients": [
-          "10 large eggs",
-          "8 oz turkey breakfast sausage (half a 1 lb package)",
-          "1 red bell pepper, finely diced",
-          "1 cup baby spinach, chopped",
-          "1/2 cup low-fat cottage cheese",
-          "1/2 cup shredded part-skim mozzarella",
-          "1/4 tsp garlic powder",
-          "Salt and pepper",
+          "1 cup old-fashioned rolled oats",
+          "1 cup low-fat cottage cheese",
+          "4 large eggs",
+          "1/2 tsp baking powder",
+          "1/2 tsp vanilla extract",
+          "1 tsp maple syrup",
+          "Zest of 1 orange",
+          "1/2 cup fresh cranberries, roughly chopped",
           "Cooking spray",
-          "Clementines (on the side)"
+          "1/2 cup plain Greek yogurt (2%), for topping",
+          "1 orange, peeled and segmented"
         ],
         "steps": [
-          "On Sunday, heat the oven to 350 F and spray a 12-cup muffin tin well.",
-          "Brown the sausage in a skillet over medium heat, breaking it up, 5 to 6 minutes. Let it cool a few minutes.",
-          "Divide the sausage, bell pepper, and spinach among the cups.",
-          "Whisk the eggs, cottage cheese, garlic powder, a pinch of salt, and pepper, then pour into the cups about three-quarters full.",
-          "Top with the mozzarella and bake 20 to 22 minutes until set in the center.",
-          "Cool, then refrigerate in a sealed container.",
-          "To serve, microwave 2 egg bites per person for 45 to 60 seconds and eat with a clementine or two."
+          "Blend the oats, cottage cheese, eggs, baking powder, vanilla, maple syrup, and orange zest until smooth. Let the batter rest 5 minutes, then stir in the cranberries.",
+          "Heat a nonstick skillet over medium heat and coat with cooking spray.",
+          "Pour about 1/4 cup batter per pancake and cook 2 to 3 minutes until bubbles form, then flip and cook 1 to 2 minutes more.",
+          "Serve topped with the Greek yogurt and orange segments."
         ]
       },
       "lunch": {
-        "name": "Mango-pineapple smoothie",
-        "minutes": 5,
-        "serves": 2,
-        "ingredients": [
-          "2 scoops vanilla protein powder",
-          "1 cup frozen mango",
-          "1 cup frozen pineapple",
-          "2 handfuls baby spinach",
-          "1 1/2 cups unsweetened almond milk",
-          "1/2 cup plain Greek yogurt (2%)",
-          "2 tbsp almond butter",
-          "1 tbsp chia seeds",
-          "Optional: 1/2 tsp grated fresh ginger, a squeeze of lime, or 1/4 tsp turmeric"
-        ],
-        "steps": [
-          "Add almond milk and yogurt to the blender first.",
-          "Add protein powder, spinach, mango, pineapple, almond butter, and chia seeds.",
-          "Blend on high 45 to 60 seconds until smooth, adding a splash of water if too thick.",
-          "Pour into two glasses and drink right away."
-        ]
-      },
-      "dinner": {
-        "name": "Pork + mushrooms",
-        "minutes": 30,
-        "serves": 2,
-        "ingredients": [
-          "1 pork tenderloin (about 1 lb), sliced into 1-inch medallions",
-          "8 oz mushrooms, sliced",
-          "12 oz green beans, trimmed",
-          "2 tbsp olive oil, divided",
-          "3 garlic cloves, minced",
-          "1 tsp dried thyme",
-          "1/2 cup low-sodium chicken broth",
-          "1 tbsp balsamic vinegar",
-          "1 tbsp butter",
-          "Salt and pepper"
-        ],
-        "steps": [
-          "Press each medallion slightly flat with your palm and season with the thyme, salt, and pepper.",
-          "Heat 1 tbsp oil in a large skillet over medium-high heat and sear the pork 3 minutes per side until 145 F. Move to a plate and tent with foil.",
-          "Add the remaining oil, the green beans, and a pinch of salt and cook 4 minutes. Add the mushrooms and cook 4 to 5 minutes more until browned and the beans are crisp-tender.",
-          "Add the garlic for 30 seconds, then the broth and balsamic, scraping up the browned bits. Simmer 2 minutes and stir in the butter.",
-          "Return the pork and any juices for 1 minute and serve."
-        ]
-      }
-    },
-    {
-      "date": "2026-12-12",
-      "weekday": "Saturday",
-      "breakfast": {
-        "name": "Black bean scramble",
-        "minutes": 15,
-        "serves": 2,
-        "ingredients": [
-          "5 large eggs",
-          "1/2 can (15 oz) black beans, rinsed",
-          "1/2 green bell pepper, diced",
-          "2 green onions, sliced",
-          "1 tsp olive oil",
-          "1/2 tsp ground cumin",
-          "1/4 cup shredded part-skim mozzarella",
-          "1/2 avocado, sliced",
-          "1/4 cup salsa",
-          "Clementines (on the side)",
-          "Salt and pepper"
-        ],
-        "steps": [
-          "Heat the oil in a nonstick skillet over medium heat and cook the bell pepper 3 minutes.",
-          "Add the black beans, green onions, and cumin and warm through, 1 to 2 minutes.",
-          "Whisk the eggs with a pinch of salt and pepper, pour them in, and stir slowly over medium-low heat until softly set, 2 to 3 minutes.",
-          "Sprinkle with the mozzarella, then serve with the avocado, salsa, and a clementine."
-        ]
-      },
-      "lunch": {
-        "name": "Leftover chicken curry",
+        "name": "Leftover wedding soup",
         "minutes": 10,
         "serves": 2,
         "ingredients": [
-          "2 portions coconut chicken curry (from Wednesday)",
-          "1 bag (10 to 12 oz) frozen riced cauliflower",
-          "Chopped cilantro (optional)",
-          "Lime wedges"
+          "2 portions Italian wedding soup (from Wednesday)",
+          "2 tbsp grated Parmesan",
+          "Lemon wedges"
         ],
         "steps": [
-          "Reheat the curry in a pot over medium heat or in the microwave with a splash of water, 3 to 4 minutes, stirring once.",
-          "Microwave the cauliflower rice according to the package.",
-          "Serve the curry over the cauliflower rice with cilantro and a squeeze of lime."
+          "Reheat the soup in a pot over medium heat or in the microwave, 4 to 5 minutes, stirring once, until the meatballs are hot all the way through.",
+          "Ladle into bowls and top with Parmesan and a squeeze of lemon."
         ]
       },
       "dinner": {
-        "name": "Steak + chimichurri",
-        "minutes": 35,
+        "name": "Haddock puttanesca",
+        "minutes": 25,
         "serves": 2,
         "ingredients": [
-          "1 lb sirloin steak (about 1 inch thick)",
-          "12 oz baby potatoes, halved",
-          "1 small head cauliflower, cut in florets (about 4 cups)",
-          "5 tbsp olive oil, divided",
-          "1/2 tsp smoked paprika",
-          "1/2 cup finely chopped fresh parsley",
-          "1 garlic clove, minced",
-          "2 tbsp red wine vinegar",
+          "1 1/4 lb haddock fillets",
+          "2 zucchini, halved and sliced",
+          "2 tbsp olive oil, divided",
+          "2 garlic cloves, minced",
+          "1 can (14.5 oz) diced tomatoes",
+          "1/4 cup Kalamata olives, halved",
+          "1 tbsp capers, drained",
           "1/2 tsp dried oregano",
           "Pinch of red pepper flakes",
+          "2 tbsp chopped parsley",
           "Salt and pepper"
         ],
         "steps": [
-          "Heat the oven to 425 F. Toss the potatoes and cauliflower with 2 tbsp oil, the paprika, salt, and pepper and roast 25 to 30 minutes, flipping halfway.",
-          "For the chimichurri, stir the parsley, garlic, vinegar, remaining 3 tbsp oil, oregano, pepper flakes, and a pinch of salt.",
-          "Pat the steak dry and season well with salt and pepper.",
-          "About 10 minutes before the vegetables are done, heat a heavy skillet over medium-high heat and cook the steak 4 to 5 minutes per side to 135 F for medium-rare.",
-          "Rest the steak 5 minutes, slice thin against the grain, and spoon the chimichurri over the steak and vegetables."
+          "Heat the oven to 425 F. Toss the zucchini with 1 tbsp oil, salt, and pepper on a sheet pan and roast 15 to 18 minutes.",
+          "Meanwhile, heat the remaining oil in a large skillet over medium heat and cook the garlic 30 seconds.",
+          "Add the tomatoes, olives, capers, oregano, and pepper flakes and simmer 5 minutes.",
+          "Pat the haddock dry, season lightly with salt and pepper, nestle it into the sauce, and spoon some sauce over. Cover and cook on medium-low 8 to 10 minutes until it flakes easily (145 F).",
+          "Sprinkle with parsley and serve with the zucchini."
         ]
       }
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-20",
       "weekday": "Sunday",
       "breakfast": {
-        "name": "Sweet potato sausage hash",
+        "name": "Spinach feta shakshuka",
         "minutes": 25,
         "serves": 2,
         "ingredients": [
-          "8 oz turkey breakfast sausage (thawed from Sunday prep)",
-          "1 large sweet potato (about 12 oz), cut in 1/2-inch cubes",
-          "1/2 yellow onion, diced",
-          "1/2 green bell pepper, diced",
-          "2 cups baby spinach",
+          "5 large eggs",
           "1 tbsp olive oil",
-          "1/2 tsp smoked paprika",
-          "4 large eggs",
-          "Salt and pepper"
+          "1/2 yellow onion, diced",
+          "1 red bell pepper, diced",
+          "2 garlic cloves, minced",
+          "1 tsp ground cumin",
+          "1 tsp smoked paprika",
+          "Pinch of red pepper flakes",
+          "1 can (14.5 oz) fire-roasted diced tomatoes",
+          "2 cups baby spinach",
+          "1/4 cup crumbled feta",
+          "1 tbsp chopped parsley",
+          "Salt and pepper",
+          "Whole-grain toast (optional, 1 slice each)"
         ],
         "steps": [
-          "Put the sweet potato cubes in a covered microwave-safe bowl with 1 tbsp water and microwave 4 minutes.",
-          "Brown the sausage in a large skillet over medium-high heat, breaking it up, about 5 minutes. Move to a plate.",
-          "Add the oil, sweet potato, onion, bell pepper, paprika, and 1/2 tsp salt and cook 8 to 10 minutes, stirring now and then, until browned.",
-          "Return the sausage and stir in the spinach until wilted.",
-          "Make 4 wells, crack an egg into each, season with pepper, cover, and cook on medium-low 5 to 6 minutes until the whites are set."
+          "Heat the oil in a large skillet over medium heat and cook the onion and bell pepper 5 minutes until soft.",
+          "Add the garlic, cumin, paprika, and pepper flakes and cook 30 seconds.",
+          "Add the tomatoes and a pinch of salt and simmer 5 minutes until slightly thickened. Stir in the spinach until wilted.",
+          "Make 5 wells, crack an egg into each, season with pepper, cover, and cook on medium-low 6 to 8 minutes until the whites are set.",
+          "Sprinkle with the feta and parsley and serve with toast if you like."
         ]
       },
       "lunch": {
-        "name": "Chicken Caesar salad",
+        "name": "Chicken apple walnut salad",
         "minutes": 10,
         "serves": 2,
         "ingredients": [
           "2 cups shredded rotisserie chicken (about half a chicken)",
-          "2 romaine hearts, chopped",
-          "1 cup cherry tomatoes, halved",
-          "1/3 cup plain Greek yogurt (2%)",
-          "1/4 cup grated Parmesan, divided",
-          "1 tbsp lemon juice",
+          "4 cups baby spinach",
+          "1 crisp apple (such as Honeycrisp), thinly sliced",
+          "1/4 cup walnuts, roughly chopped",
+          "1/4 cup crumbled feta",
+          "2 tbsp dried cranberries (optional)",
+          "2 tbsp olive oil",
+          "1 tbsp apple cider vinegar",
           "1 tsp Dijon mustard",
-          "1 small garlic clove, grated",
-          "1 tsp olive oil",
-          "Black pepper"
+          "1 tsp honey",
+          "Salt and pepper"
         ],
         "steps": [
-          "Whisk the yogurt, 2 tbsp Parmesan, lemon juice, Dijon, garlic, olive oil, and plenty of pepper. Thin with a teaspoon of water if needed.",
-          "Toss the romaine and tomatoes with most of the dressing.",
-          "Top with the chicken, drizzle with the rest of the dressing, and sprinkle with the remaining Parmesan."
+          "Whisk the olive oil, vinegar, Dijon, honey, a pinch of salt, and pepper in a large bowl.",
+          "Add the spinach and apple and toss with most of the dressing.",
+          "Top with the chicken, walnuts, feta, and cranberries and drizzle with the rest of the dressing."
         ]
       },
       "dinner": {
-        "name": "Everything salmon",
+        "name": "Pistachio salmon",
         "minutes": 35,
         "serves": 2,
         "ingredients": [
           "2 salmon fillets (6 oz each)",
-          "12 oz baby potatoes, halved",
-          "12 oz Brussels sprouts, halved",
+          "1/4 cup shelled pistachios, finely chopped",
+          "1 tbsp Dijon mustard",
+          "1 tsp honey",
+          "2 medium sweet potatoes (about 1 lb), cut in 3/4-inch cubes",
+          "1 broccoli crown, cut in florets",
           "2 tbsp olive oil, divided",
-          "1 tbsp everything bagel seasoning",
-          "1 tsp Dijon mustard",
+          "1/2 tsp garlic powder",
           "1 lemon",
-          "1/4 cup plain Greek yogurt (2%)",
-          "1/2 tsp dried dill",
           "Salt and pepper"
         ],
         "steps": [
           "Heat the oven to 425 F and line a sheet pan.",
-          "Toss the potatoes and Brussels sprouts with 1 1/2 tbsp oil, salt, and pepper and roast 15 minutes.",
-          "Brush the salmon with the Dijon and remaining oil and press on the everything seasoning (it's salty, so skip extra salt).",
-          "Push the vegetables aside, add the salmon, and roast 10 to 12 minutes until it flakes easily (145 F).",
-          "Mix the yogurt with the dill and a squeeze of lemon and serve with lemon wedges."
+          "Toss the sweet potatoes with 1 tbsp oil, salt, and pepper and roast 15 minutes.",
+          "Toss the broccoli with the remaining oil, the garlic powder, and a pinch of salt. Stir the Dijon and honey together.",
+          "Push the sweet potatoes aside, add the broccoli and salmon, brush the salmon with the Dijon mixture, and press on the pistachios.",
+          "Roast 10 to 12 minutes until the salmon flakes easily (145 F). Serve with lemon wedges."
         ]
       }
     }
